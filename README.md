@@ -1,0 +1,43 @@
+# LightKauz – Beyond ordinary lighting.
+
+Öffentliche Produktwebsite für das LightKauz-System. Aktueller Stand: Website V0.1.
+
+## Inhalt
+
+- Produktpräsentation und vereinfachte Systemarchitektur
+- Produktfamilie und ausdrücklich ungemessene Pixel-Kapazitätsziele
+- Anwendungsbeispiele und interaktive Szenenvorschau
+- Entwicklungsstatus und Roadmap
+
+Die Website enthält **keine** Hardware-, Firmware- oder Softwarequellen des eigentlichen LightKauz-Systems, keine Schaltpläne, keine Fertigungsdaten und keine interne Dokumentation. Die Systementwicklung erfolgt separat und bleibt privat. Die Veröffentlichung dieser Website ist keine Open-Source-Freigabe.
+
+## GitHub Pages
+
+1. Repository-Einstellungen → **Pages**.
+2. Unter **Build and deployment** als Quelle **Deploy from a branch** wählen.
+3. Branch **main**, Verzeichnis **/ (root)** auswählen und speichern.
+4. Die erwartete Projektadresse nach erfolgreichem Deployment ist `https://bitkauz.github.io/Lightkauz/`.
+
+Die Website ist statisch und benötigt weder Build-Toolchain noch Backend. Das Favicon und sämtliche Illustrationen sind lokal eingebunden. Die Demo läuft nur im Browser und kommuniziert nicht mit realer Hardware; keine Analyse- oder Tracking-Skripte.
+
+Vor dem Livegang die Angaben zum Betreiber sowie ggf. Impressum und Datenschutz vervollständigen. Veröffentlichte Inhalte und Produktstatus regelmäßig prüfen.
+
+## Lokale Vorschau
+
+```bash
+python3 -m http.server 8000
+```
+
+Danach `http://localhost:8000/` öffnen.
+
+## Dateien
+
+- `index.html` – responsive Produktseite mit eingebettetem CSS und JavaScript
+- `favicon.svg` – stilisiertes LightKauz-Symbol
+- `.nojekyll` – direktes statisches GitHub-Pages-Hosting
+
+## Rechte und Entwicklungsstand
+
+LightKauz ist eine proprietäre Systementwicklung von Bitkauz. Alle Rechte vorbehalten, soweit nicht Rechte Dritter oder separate Lizenzen gelten. Die öffentliche Bereitstellung der Website erteilt keine allgemeine Lizenz zur Übernahme des Inhalts oder zur Nutzung des LightKauz-Systems. Es wird keine Open-Source-Lizenz erteilt.
+
+Alle Produktabbildungen sind konzeptionell; Entwicklungsziele sind keine zugesicherten Eigenschaften. Kein qualifiziertes Hardwareprodukt und keine Fertigungsfreigabe.
