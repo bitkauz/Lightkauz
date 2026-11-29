@@ -1,11 +1,12 @@
 # LightKauz – Beyond ordinary lighting.
 
-Öffentliche Produktwebsite für das LightKauz-System. Aktueller Stand: Website V0.2.
+Öffentliche Produktwebsite für das LightKauz-System. Aktueller Stand: Website V0.3.
 
 ## Inhalt
 
 - Produktpräsentation und vereinfachte Systemarchitektur
-- Produktfamilie und ausdrücklich ungemessene Pixel-Kapazitätsziele
+- Sechs Produktdetailseiten und ausdrücklich ungemessene Pixel-Kapazitätsziele
+- Interaktiver Systemplaner für mehrere Lichtzonen, Betriebsprofile, Netzwerk und Kapazitätsreserve; Textkopie und Druckansicht
 - Anwendungsbeispiele und interaktive Szenenvorschau
 - Geplante Serviceleistungen: Updates, Bring-in, Recovery, Konfiguration, Diagnose und Reparatur; einheitlicher LK Service Port
 - Entwicklungsstatus und Roadmap
@@ -25,6 +26,10 @@ Die Website ist statisch und benötigt weder Build-Toolchain noch Backend. Das F
 
 Vor dem Livegang die Angaben zum Betreiber sowie ggf. Impressum und Datenschutz vervollständigen. Veröffentlichte Inhalte und Produktstatus regelmäßig prüfen.
 
+## Systemplaner
+
+Der Planer ermittelt je Zone die minimale rechnerische Node-Anzahl nach dem gewählten Profil und Netzwerk. Bei gleicher Anzahl werden möglichst kleinere Module gewählt; die Reserve wird von den ungemessenen Basiswerten abgezogen. Ethernet ist die Standardeinstellung, Mini ist ausdrücklich optional. Es wird ein Master je Standort vorgesehen. Keine Kapazitätszusage, elektrische Auslegung oder Bestellung. Der Planer sendet keine Eingaben an einen Server.
+
 ## Lokale Vorschau
 
 ```bash
@@ -35,7 +40,11 @@ Danach `http://localhost:8000/` öffnen.
 
 ## Dateien
 
-- `index.html` – responsive Produktseite mit eingebettetem CSS und JavaScript
+- `index.html` – responsive Produktübersicht
+- `produkte/*.html` – Produktdetailseiten (Master, Pixel, LAN, Pro, Mini, DMX)
+- `systemplaner.html` – interaktive Konzeptplanung für RGB-Pixel
+- `assets/site.css` – gemeinsamer responsiver Stil
+- `assets/planner.js` – rein browserseitige Planungslogik
 - `favicon.svg` – stilisiertes LightKauz-Symbol
 - `.nojekyll` – direktes statisches GitHub-Pages-Hosting
 
