@@ -1,15 +1,18 @@
 # LightKauz – Beyond ordinary lighting.
 
-Öffentliche Produktwebsite für das LightKauz-System. Aktueller Stand: Website V0.1.
+Öffentliche Produktwebsite für das LightKauz-System. Aktueller Stand: Website V0.2.
 
 ## Inhalt
 
 - Produktpräsentation und vereinfachte Systemarchitektur
 - Produktfamilie und ausdrücklich ungemessene Pixel-Kapazitätsziele
 - Anwendungsbeispiele und interaktive Szenenvorschau
+- Geplante Serviceleistungen: Updates, Bring-in, Recovery, Konfiguration, Diagnose und Reparatur; einheitlicher LK Service Port
 - Entwicklungsstatus und Roadmap
 
 Die Website enthält **keine** Hardware-, Firmware- oder Softwarequellen des eigentlichen LightKauz-Systems, keine Schaltpläne, keine Fertigungsdaten und keine interne Dokumentation. Die Systementwicklung erfolgt separat und bleibt privat. Die Veröffentlichung dieser Website ist keine Open-Source-Freigabe.
+
+Die Serviceleistungen sind in Planung, noch nicht buchbar. Öffentliche Preise und Konditionen werden erst nach Festlegung ergänzt; interne technische Details verbleiben in der privaten Systementwicklung.
 
 ## GitHub Pages
 
