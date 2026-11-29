@@ -1,11 +1,12 @@
 # LightKauz – Beyond ordinary lighting.
 
-Öffentliche Produktwebsite für das LightKauz-System. Aktueller Stand: Website V0.3.
+Öffentliche Produktwebsite für das LightKauz-System. Aktueller Stand: Website V0.4.
 
 ## Inhalt
 
 - Produktpräsentation und vereinfachte Systemarchitektur
-- Sechs Produktdetailseiten und ausdrücklich ungemessene Pixel-Kapazitätsziele
+- Sechs Produktdetailseiten, Schnittstellen-/Protokolltabellen mit Status und ausdrücklich ungemessene Pixel-Kapazitätsziele
+- Technikübersicht mit Modulvergleich für Anschlüsse, Versorgung und geplante Protokolle
 - Interaktiver Systemplaner für mehrere Lichtzonen, Betriebsprofile, Netzwerk und Kapazitätsreserve; Textkopie und Druckansicht
 - Anwendungsbeispiele und interaktive Szenenvorschau
 - Geplante Serviceleistungen: Updates, Bring-in, Recovery, Konfiguration, Diagnose und Reparatur; einheitlicher LK Service Port
@@ -42,6 +43,7 @@ Danach `http://localhost:8000/` öffnen.
 
 - `index.html` – responsive Produktübersicht
 - `produkte/*.html` – Produktdetailseiten (Master, Pixel, LAN, Pro, Mini, DMX)
+- `technik.html` – modulübergreifende Schnittstellen- und Protokollmatrix
 - `systemplaner.html` – interaktive Konzeptplanung für RGB-Pixel
 - `assets/site.css` – gemeinsamer responsiver Stil
 - `assets/planner.js` – rein browserseitige Planungslogik
