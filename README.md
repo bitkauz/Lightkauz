@@ -1,21 +1,22 @@
 # LightKauz – Beyond ordinary lighting.
 
-Public product website · Website V0.6 · German / English.
+Public product website · Website V0.7 · German / English.
 
 LightKauz ist eine proprietäre Produktmarke von Bitkauz in Entwicklung. Die Website enthält ausschließlich öffentliche Produktinformationen, Konzeptillustrationen und browserseitige Website-Funktionen. Keine Systemquellen, Schaltpläne, Layouts, Stücklisten oder internen Fertigungsdaten. Keine Open-Source-Freigabe. Rechte Dritter und separate Lizenzen bleiben unberührt.
 
 ## Website
 
 - `index.html` / `en/index.html`: vollständige DE/EN-Versionen mit Sprachwechsel und aufklappbarer mobiler Navigation.
-- `produkte/*.html` / `en/produkte/*.html`: aktuelle Produktfamilien und technische Daten, keine PDF-Datenblätter.
+- `produkte/*.html` / `en/produkte/*.html`: aktuelle Produktfamilien und technische Daten, neu SystemPower / LightPower V0.1; keine PDF-Datenblätter.
 - `technik.html`: Schnittstellen- und Protokollübersicht.
-- `preise.html`: nicht verbindliche geplante Geräte-, Paket- und Servicepreise, offene Beträge ausdrücklich als offen markiert.
+- `preise.html`: bisher öffentlich genannte, unverbindliche Geräte-, Paket- und Service-Planungspreise (29.11.2026), nun in Überarbeitung; neue Beträge nicht öffentlich festgelegt.
 - `service.html`: geplante Serviceleistungen, Servicepartner und statische Portal-Konzeptansicht.
 - `community.html`: freiwilliges, noch nicht implementiertes LK Sync / Community-Konzept.
-- `software.html` / `entwicklung.html`: Control-Simulation und aktueller Entwicklungsstand.
+- `software.html` / `entwicklung.html`: Control-Simulation, öffentliche eigenständige UI-Konzeptvorschau und aktueller Entwicklungsstand.
 - `systemplaner.html`: RGB-Konzeptplanung. Pro/Mini mit bisherigen ungemessenen Zielen; Pixel Hybrid nur mit eigenen, expliziten Annahmen. Keine Bestellung, keine elektrische Auslegung.
 - `assets/site.css`, `assets/planner.js`: gemeinsamer Website-Stil und rein lokale Planungslogik.
 - `assets/navigation.js`: mobiles Menü (native Details, Escape und Schließen bei Auswahl).
+- `assets/control-preview.js`: rein lokale Präsentationsansichten mit fiktiven Daten; keine Hardwarebefehle oder API-Anbindung.
 
 ## Hosting
 
