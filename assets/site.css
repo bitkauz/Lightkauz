@@ -59,3 +59,23 @@
 @media print{.mobile-menu{display:none!important}}
 
 .mobile-menu:not([open]) .mobile-nav{display:none}
+
+/* Website V0.7 – local Control concept preview, not live system UI */
+.control-preview{border:1px solid var(--border);background:#10141f;border-radius:20px;overflow:hidden;margin-top:24px}
+.preview-head{padding:18px 22px;display:flex;align-items:center;justify-content:space-between;gap:14px;border-bottom:1px solid var(--border)}
+.preview-head strong{font-size:1.2rem}.preview-head p{font-size:.83rem;color:var(--muted)}
+.preview-tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;padding:12px 22px;border-bottom:1px solid var(--border)}
+.preview-tab{padding:11px 8px;min-height:44px;background:var(--surface2);color:var(--muted);border:1px solid var(--border);border-radius:8px;cursor:pointer;font:inherit;font-weight:650;font-size:.88rem}
+.preview-tab[aria-pressed="true"]{color:var(--cyan);border-color:#79e6fa80;background:#162c3b}
+.preview-tab:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
+.preview-body{padding:24px 22px;min-height:175px}
+.preview-pane[hidden]{display:none}
+.preview-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:16px}
+.preview-metrics>div{background:var(--surface2);border:1px solid var(--border);border-radius:12px;padding:15px;display:flex;flex-direction:column;gap:8px}
+.preview-metrics span{color:var(--muted);font-size:.78rem}
+.preview-metrics strong{color:var(--text);font-size:1.04rem;overflow-wrap:anywhere}
+.preview-controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:15px 22px;border-top:1px solid var(--border)}
+.preview-stop,.preview-lock{padding:9px 16px;border:1px solid #af5a62;color:#ffb4bc;background:#2c1a24;border-radius:8px;font-size:.88rem;font-weight:750}
+.preview-lock{border-color:#686a86;color:#d9d4f0;background:#252233}
+.preview-controls .caption{margin:0 0 0 auto}
+@media(max-width:600px){.preview-tabs{grid-template-columns:repeat(2,minmax(0,1fr));padding:12px}.preview-body{padding:18px 12px}.preview-metrics{grid-template-columns:1fr;gap:8px}.preview-head,.preview-controls{padding:15px 12px}.preview-controls .caption{flex-basis:100%;margin:0}}
