@@ -1,6 +1,6 @@
 # LightKauz – Beyond ordinary lighting.
 
-Public product website · Website V0.7 · German / English.
+Public product website · Website V0.8 · German / English.
 
 LightKauz ist eine proprietäre Produktmarke von Bitkauz in Entwicklung. Die Website enthält ausschließlich öffentliche Produktinformationen, Konzeptillustrationen und browserseitige Website-Funktionen. Keine Systemquellen, Schaltpläne, Layouts, Stücklisten oder internen Fertigungsdaten. Keine Open-Source-Freigabe. Rechte Dritter und separate Lizenzen bleiben unberührt.
 
@@ -12,7 +12,7 @@ LightKauz ist eine proprietäre Produktmarke von Bitkauz in Entwicklung. Die Web
 - `preise.html`: bisher öffentlich genannte, unverbindliche Geräte-, Paket- und Service-Planungspreise (29.11.2026), nun in Überarbeitung; neue Beträge nicht öffentlich festgelegt.
 - `service.html`: geplante Serviceleistungen, Servicepartner und statische Portal-Konzeptansicht.
 - `community.html`: freiwilliges, noch nicht implementiertes LK Sync / Community-Konzept.
-- `software.html` / `entwicklung.html`: Control-Simulation, öffentliche eigenständige UI-Konzeptvorschau und aktueller Entwicklungsstand.
+- `software.html` / `entwicklung.html`: Control-Simulation mit vier integrierten Bedienansichten, öffentliche eigenständige UI-Konzeptvorschau und aktueller Entwicklungsstand vom 05.12.2026 (Master Core V0.3d, IO/Panel-Konzeptfortschritt).
 - `systemplaner.html`: RGB-Konzeptplanung. Pro/Mini mit bisherigen ungemessenen Zielen; Pixel Hybrid nur mit eigenen, expliziten Annahmen. Keine Bestellung, keine elektrische Auslegung.
 - `assets/site.css`, `assets/planner.js`: gemeinsamer Website-Stil und rein lokale Planungslogik.
 - `assets/navigation.js`: mobiles Menü (native Details, Escape und Schließen bei Auswahl).
